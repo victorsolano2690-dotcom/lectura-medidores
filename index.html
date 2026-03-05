@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lectura de Medidores V4</title>
+
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="login">
+<h2>Ingreso Lecturador</h2>
+<input id="lector" placeholder="Nombre del lecturador">
+<button onclick="login()">Ingresar</button>
+</div>
+
+<div id="app" style="display:none">
+
+<header>
+<h2>📱 Lectura Medidores V4</h2>
+</header>
+
+<div class="controls">
+<input type="file" id="excelFile" accept=".xlsx,.xls,.csv">
+<button onclick="cargarExcel()">Cargar Excel</button>
+<button onclick="exportar()">Exportar Lecturas</button>
+</div>
+
+<div id="map"></div>
+
+<div id="panel">
+
+<h3 id="titulo">Seleccione suministro</h3>
+
+<p id="usuario"></p>
+<p id="direccion"></p>
+<p id="sector"></p>
+<p id="ultima"></p>
+
+<label>Nueva lectura</label>
+<input type="number" id="lectura">
+
+<label>Foto</label>
+<input type="file" id="foto" accept="image/*" capture="environment">
+
+<textarea id="obs" placeholder="Observación"></textarea>
+
+<button onclick="guardar()">Guardar lectura</button>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

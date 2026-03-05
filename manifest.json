@@ -1,0 +1,9 @@
+
+{
+"name":"Lectura Medidores V4",
+"short_name":"Medidores",
+"start_url":"index.html",
+"display":"standalone",
+"background_color":"#ffffff",
+"description":"App avanzada de lectura de medidores"
+}
